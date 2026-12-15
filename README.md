@@ -66,7 +66,3 @@ To run the function tests separately, use `python tests/test_analysis_tools.py` 
 ## Limitations
 
 Fixed earthquake depths, earthquake location uncertainties, geographic grid size, and small sample sizes may influence the results. The rectangular study area also includes earthquakes that may not be directly associated with subduction.
-
-## Acknowledgments
-
-Earthquake data were provided by the United States Geological Survey. This project was completed as part of EAPS 507 at Purdue University.
